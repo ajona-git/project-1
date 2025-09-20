@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+         <meta name="author" content="Dodo Jonathan">
+         <meta name="descripton" content="<!--our content goes here as a brief descrption of the web page-->">
+        <title>Page title</title>
+        <link rel="icon" href="<!--an icon with your title-->" type="image/x-icon">
+        <link rel="stylesheet" href="Main.css" type="text/css">
+    </head>
+    <body>
+        <header></header> <!--this shows more clearly the heading of a page and could contain the nav bar, could be one or more in the page-->
+        <main></main><!--should contain all the sections in the webpage and should be one in the page-->
+        <footer></footer><!--used as a footer and could be one or more e.g footers of a blog post of social media post-->
+        <!--the header, main and footer tags add semantic meaning to the page and help assistive tech figure out the post more efficiently-->
+        <!--id's are used to name a whole bunch of things even navs -->
+        <h1>Tis the boldest font that usually acts as a header and should only be one in the page</h1>
+        <hr><!-- this adds a horizontal rule-->
+        <br><!--adds white space to a webpage -->
+        <em><!--This tag adds a little emphasis on a sentence or word with which it is used something like an italic --></em>
+        <strong><!-- tag that is used to also emphasise things in line--></strong> 
+        <abbr title="<!-- title of the abbriviation that is going to br used in yhe webpage-->"> <!--the abbriviation itself--></abbr>
+        <address><!-- For when an adess is to be entered--></address>
+
+     <a href="#">Back to top</a><!--this is a hyperlink to the top of the page used in a back to top scenario-->
+     <a href="file.file type"download>file name</a> <!--this is a hyperlink to download content from a web page-->
+     <a href="mailto:dodoajona@gmail.com">my email address</a><!--hyperlink to request an email although unadvised-->
+     <a href="tel:+2347051641674">my phone number</a><!--hyperlink to request a call-->
+     <a href="https://www.google.com/" target="_blank">Google</a><!--open a hyperlink in a new tab-->
+     <a href="/">back to home</a><!--hyperlink from any page to the index page-->
+
+     <!-- to hyperlink to certain place within a same webpage, you should enclose the different places with the section tag-->
+      <a href="#<!--id name-->"> description of the id name</a>
+
+      <section id="<!--id name-->">
+        <!--section content goes here-->
+      </section>
+      <!-- The section and articlel tag can both br used for the same purpose but as an english person, article should be used to enclose a group of sections-->
+       <article id="id name"></article>  <!--how to use the article tag--> 
+     
+     <!-- how to use images in HTML5-->
+      <figure>
+ <img src="<!--image name goes here.img type-->" alt="<!--text that pops up in the event that image doesnt load-->" titile="text that comes up when you hover over the image" width="<!--image wdth-->" height="<!--changes with the width to keep the same aspect ratio-->"  loading="lazy<!--this makes images load only when they are needed in the webpage-->">
+ <figcaption>
+  <!--caption for the image-->
+ </figcaption>  
+</figure>
+<!--if you are going to have more than one nav section in the page, it is good practice to label such in order of importance for assistive tech using the aria tag-->
+<nav aria-label="primary-navigation"></nav>
+<aside>
+    <details>
+        <summary>what is your full name</summary><p>jonathan Dodo Myirya Olamideji</p>
+    </details>
+</aside>
+<!--another section of complimentary text that is not as important as the main section-->
+
+<code></code> <!--used in the event that you want to writ actual code in your page-->
+<mark>used to highlight text</mark>
+<time datetime="<!-- An axcepted value of time-->"> time e.g 8 am</time><!--look up the time attribute in MDN-->
+<table>
+    <caption>Table caption</caption>
+    <thead>
+         <tr>
+        <th> colum 1</th>
+        <th>column 2</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+        <td>row 1, column 1</td>
+        <td>row 1, column 2</td>   <!--how to use tables-->
+    </tr>
+    <tr>
+        <td>row 2, column 1</td>
+        <td>row 2, column 2</td>
+    </tr>
+    <tr>
+        <td rowspan="2"> row span</td>
+        <td>column 2</td>
+    </tr>
+    <tr>
+        <td> column 2</td>
+    </tr>
+   </tbody>
+</table>
+<!-- you can also use semantic elements such as head, tbody and tfoot to enclose the table's head and body respectively-->
+
+<!-- how to use forms in your page-->
+ <form action="<!-- the location you want to send the information usually our own server-->http://httpbin.org/get" method="get">
+    <fieldset><legend>Personal information</legend> <!--this is used to section the form when it is large and required for many purposes-->
+<p>
+    <label for="<!-- the function of the label-->FirstName">first Name:</label>
+    <input type="text" name="firstName" id="firstName" placeholder="jonathan" autocomplete="on" required >  <! the-- match the first name and id name and the for name. the autocomplete remembers thing that have been in thr field before and suggests them. required makes the form unsubmittabe until that specific field is filled-->
+</p>    
+<p>
+       <label for="<!-- the function of the label-->lastName">Last Name:</label>
+    <input type="text" name="lastName" id="lastName" placeholder="Dodo" autocomplete="on" required > <!--use the autofocus tag if you want the page to open and immediately scroll to the label with this tag-->
+<p>
+    <label for="password">Password:</label>
+    <input type="password" name="password" id="password" placeholder="enter your password" required>
+</p>
+<P>
+    <label for="phone">Phone:</label>
+    <input type="tel" name="phone" id="phone" placeholder="07051641674" pattern="[0-9]{11}" required>
+</P>
+<p>
+    <label for="age">Age:</label>
+    <input type="number" name="age" id="age" min="11" max="18" step="1" value="15">
+</p>
+<p>
+    <label for="color">Pick a color:</label>
+    <select name="color" id="color" multiple size="3">
+    <optgroup></optgroup>    
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="yellow">Yellow</option>
+        <option value="grey">Grey</option>
+        <option value="purple">Purple</option>
+        <option value="white" selected>White</option>
+    </optgroup>
+    </select>
+</p>
+<!-- <p>
+    <label for="color">Pick a color</label>
+    <input type="text" name="color" id="color" list="color-list">
+    <datalist id="color-list">
+        <option value="red">
+        <option value="blue">
+        <option value="yellow">
+        <option value="purple">
+        <option value="grey">
+        <option value="white">
+    </datalist>
+</p> -->
+</fieldset>
+ </form>
+</p> 
+    </body>
+
+
+</html>
